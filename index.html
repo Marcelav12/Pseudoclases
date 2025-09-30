@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pseudoclases</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body {
+        background: #ffffff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      h1 {
+        text-align: center;
+        color: #1e293b;
+        font-weight: 300;
+        margin: 40px 0;
+        font-size: 2.5rem;
+      }
+
+      .borde {
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        border: 1px solid #e2e8f0;
+        margin-bottom: 20px;
+        padding: 24px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .borde:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .borde h2 {
+        color: #334155;
+        font-weight: 400;
+        font-size: 1.25rem;
+        margin-bottom: 20px;
+        text-align: center;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 12px;
+      }
+
+      .cambio {
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        background: linear-gradient(145deg, #667eea, #764ba2);
+        color: white;
+        padding: 20px 40px;
+        border-radius: 15px;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: 600;
+        box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+      }
+
+      .cambio:hover {
+        background: linear-gradient(145deg, #ff6b6b, #ee5a24);
+        color: white;
+        transform: scale(1.15) rotate(2deg);
+        box-shadow: 0 15px 40px rgba(238, 90, 36, 0.4);
+      }
+
+      button {
+        background: #3b82f6;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+      }
+
+      button:hover {
+        background: #2563eb;
+      }
+
+      #fullscreen:fullscreen {
+        padding: 42px;
+        background-color: rgb(153, 218, 225);
+        border: 2px solid rgb(64, 0, 255);
+        font-size: 200%;
+      }
+
+      #fullscreen:fullscreen > h1 {
+        color: red;
+      }
+
+      #fullscreen:fullscreen > p {
+        color: darkred;
+      }
+
+      #fullscreen:fullscreen > button {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudoclases</h1>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 borde">
+          <h2>Pseudoclases</h2>
+          <button onclick="this.innerText='Activo'">Click</button>
+        </div>
+        <div class="col-md-3 borde">
+          <h2>Pseudoclases</h2>
+          <button onclick="this.innerText='Activo'">Click</button>
+        </div>
+        <div class="col-md-3 borde">
+          <h2>Pseudoclases</h2>
+          <button onclick="this.innerText='Activo'">Click</button>
+        </div>
+        <div class="col-md-3 borde">
+          <h2>Pseudoclases</h2>
+          <button onclick="this.innerText='Activo'">Click</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-3 borde">
+          <h2>:fullscreen</h2>
+          <div id="fullscreen">
+            <button onclick="document.getElementById('fullscreen').requestFullscreen()">Pantalla completa</button>
+          </div>
+        </div>
+  <div class="col-md-4 borde">
+    <h2>Pseudoclases</h2>
+    <input type="checkbox" id="check1">
+    <label for="check1">Selecciona</label>
+  </div>
+  <div class="col-md-4 borde">
+    <h2>Pseudoclases</h2>
+    <input type="checkbox" id="check2">
+    <label for="check2">Por defecto</label>
+  </div>
+</div>
+
+  </body>
+</html>
